@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ChatFun
+
+A modern Next.js application with TypeScript and Tailwind CSS.
 
 ## Getting Started
 
@@ -28,6 +30,23 @@ To learn more about Next.js, take a look at the following resources:
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Tech Stack
+
+- **Next.js 16** - React framework
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Utility-first CSS framework
+- **ESLint** - Code linting
+
+## Project Structure
+
+```
+src/
+├── app/              # App Router pages and layouts
+├── components/       # Reusable React components
+├── lib/             # Utility functions and configurations
+└── styles/          # Global styles
+```
 
 ## Deploy on Vercel
 
